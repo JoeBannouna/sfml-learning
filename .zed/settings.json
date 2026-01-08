@@ -1,0 +1,6 @@
+{
+  "file_scan_inclusions": [
+    "build/compile_commands.json",
+    "build/_deps/sfml-src/include/**",
+  ],
+}
